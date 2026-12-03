@@ -1,0 +1,4 @@
+evaluation,model,balanced_accuracy,auroc
+participant_holdout,signal_logistic_regression,0.6288254755996692,0.6685351916731489
+participant_holdout,window_order_only,0.9932795698924731,0.999820246560296
+participant_and_block_holdout,signal_logistic_regression,0.6017,0.6258

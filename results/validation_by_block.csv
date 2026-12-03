@@ -1,0 +1,9 @@
+blocks,budget,supervised_participants,scratch_balanced_accuracy,pretrained_balanced_accuracy,scratch_auroc,pretrained_auroc,auroc_change
+1-4,full,38,0.6500,0.6481,0.7323,0.7143,-0.0180
+1-4,reduced,10,0.6212,0.6250,0.6507,0.6340,-0.0167
+5-8,full,38,0.6154,0.6346,0.6395,0.6461,0.0067
+5-8,reduced,10,0.6269,0.6154,0.6818,0.6620,-0.0198
+9-12,full,38,0.5173,0.4827,0.4584,0.4732,0.0148
+9-12,reduced,10,0.5019,0.5096,0.4973,0.4941,-0.0033
+13-16,full,38,0.5962,0.5538,0.5673,0.4940,-0.0733
+13-16,reduced,10,0.7077,0.7019,0.7647,0.7707,0.0060
